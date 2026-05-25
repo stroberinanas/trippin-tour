@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,400;1,700&display=swap');
+
+/* login style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+body {
+    background-color: #c9d6ff;
+    background: linear-gradient(to left, #e2e2e2, #c9d6ff);
+}
+
+.container {
+    position: relative;
+    overflow: hidden;
+    background-color: #6b93c3;
+}
+
+.section {
+    position: relative;
+    height: 535px;
+    margin: 70px;
+    /* background-color: #f9f9f9; */
+    /* border-radius: 36px; */
+}
+
+.section .left {
+    position: absolute;
+}
+
+.section .right {
+    position: absolute;
+    background: linear-gradient(to left, #e2e2e2, #c9d6ff);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    right: 6%;
+    top: 0;
+    height: 540px;
+    width: 800px;
+    padding: 0 100px;
+    border-radius: 36px;
+}
+
+.notice {
+    margin-top: 20px;
+    position: absolute;
+    top: 70px;
+    left: 42.5%;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.login {
+    position: absolute;
+    width: 500px;
+    top: 75px;
+    left: 30%;
+}
+
+.login p {
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0.3px;
+    margin: 20px 0;
+}
+
+.login h2 {
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.login a {
+    color: #487dbc;
+    font-size: 13px;
+    margin: 15px 0 10px;
+}
+
+.login form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.login input {
+    background-color: #eeeeee00;
+    border: 1px solid #2a2b2d;
+    border-radius: 8px;
+    margin: 10px 0;
+    padding: 10px 15px;
+    font-size: 13px;
+    width: 100%;
+    outline-width: 0.5px;
+}
+
+.login button {
+    background-color: #487dbc;
+    color: #fff;
+    font: 15px;
+    font-weight: 700;
+    border: transparent;
+    border-radius: 30px;
+    padding: 10px 100px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login button:hover {
+    background-color: #6c94c6;
+    color: #fff;
+}
